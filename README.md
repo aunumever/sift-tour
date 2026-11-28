@@ -4,8 +4,6 @@ SIFT, the Survey of Industrial Farming and Testing, is a search tool for patents
 
 This package is the engine behind the tour a visitor takes the first time they open SIFT. The tour teaches the whole tool one step at a time, and the visitor does every step with their own hands.
 
-Built by Aunum, Full Stack Developer and Designer with over 20 years of experience.
-
 Founder and Developer, SIFT, Independent project, 2026
 
 https://github.com/aunumever
