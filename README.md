@@ -2,7 +2,7 @@
 
 SIFT, the Survey of Industrial Farming and Testing, is a search tool for patents, tech papers, welfare studies, and news articles on farm animal technology. It lives at https://sift.watch
 
-This package is the engine behind the tour a visitor takes the first time they open SIFT. The tour teaches the whole tool one step at a time, and the visitor does every step with their own hands.
+This package is the engine behind the tour SIFT offers a visitor when they first arrive. The tour teaches the whole tool one step at a time, and the visitor does every step with their own hands.
 
 Founder and Developer, SIFT, Independent project, 2026
 
